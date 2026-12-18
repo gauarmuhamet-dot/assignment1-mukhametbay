@@ -1,0 +1,14 @@
+{
+  "name": "assignment1-mukhametbay",
+  "version": "1.0.0",
+  "description": "Movies REST API - Web Technologies 2 Assignment 1",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Mukhametbay Gauhar",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {}
+}
