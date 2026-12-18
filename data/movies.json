@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "id": "775ae110-de29-4f5f-bbb9-86473de2497d",
+    "title": "Interstellar",
+    "genre": "Science Fiction",
+    "year": 2014,
+    "rating": 8.7,
+    "createdAt": "2026-12-18T19:23:03.718Z",
+    "updatedAt": "2026-12-18T19:23:03.718Z"
+  },
+  {
+    "id": "b27b311a-8565-4bb5-97c1-c0fcd5ff3bb7",
+    "title": "Inception",
+    "genre": "Science Fiction",
+    "year": 2010,
+    "rating": 8.8,
+    "createdAt": "2026-12-18T19:24:26.852Z",
+    "updatedAt": "2026-12-18T19:24:26.852Z"
+  },
+  {
+    "id": "175ab12b-f1a2-4fe6-9e38-7e6bcef41cb2",
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "rating": 9,
+    "createdAt": "2026-12-18T19:24:50.060Z",
+    "updatedAt": "2026-12-18T19:24:50.060Z"
+  },
+  {
+    "id": "0254e5a8-6531-4787-a3a1-2be304175e09",
+    "title": "The Notebook",
+    "genre": "Romance",
+    "year": 2004,
+    "rating": 7.8,
+    "createdAt": "2026-12-18T19:25:02.908Z",
+    "updatedAt": "2026-12-18T19:25:02.908Z"
+  },
+  {
+    "id": "837e6f29-744e-44db-b41f-4af97487234b",
+    "title": "Titanic",
+    "genre": "Romance",
+    "year": 1997,
+    "rating": 7.9,
+    "createdAt": "2026-12-18T19:26:59.909Z",
+    "updatedAt": "2026-12-18T19:26:59.909Z"
+  }
+]
